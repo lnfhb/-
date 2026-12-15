@@ -2260,30 +2260,7 @@ var dizhi = nbym || fabu || 'http://s001.feylen6.top';
         }
         setResult(d)
     },
-    𝐜𝐨𝐝𝐞_: getItem('𝐜𝐨𝐝𝐞_', ''),
-    𝐜𝐨𝐝𝐞_1: () => {
-        var d = csdown.d;
-        d.push({   
-            title: "确认",
-            url: $.toString(() => {
-                putMyVar('mima_', input)
-                let code = base64Decode(hexToBase64('7169657a69706f6a6965303031'))
-                if (input == code) {
-                    setItem('𝐜𝐨𝐝𝐞_', '1')
-                    toast('密码正确')
-                    refreshPage(false)
-                } else {
-                    toast('密码错误')
-                }
-                return 'hiker://empty'
-            }),
-               desc: "请输入密码",
-               col_type: "input",
-            extra: {
-                defaultValue: getMyVar('mima_', ''),
-            }
-        })
-    },
+    𝐜𝐨𝐝𝐞_: '1',
     xiaoshuoerji: () => {
         var d = csdown.d;
         eval(csdown.rely(csdown.aes));
